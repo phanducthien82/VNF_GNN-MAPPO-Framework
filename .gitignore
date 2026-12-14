@@ -1,0 +1,20 @@
+# Data of the release r10: unzip its archives in this folder
+runs/
+runs_v21/
+runs_v3/
+runs_v4/
+runs_v5/
+results/
+results_v3/
+results_v4/
+results_v5/
+logs/
+# Generated tables, figures and LaTeX macros
+gen_r8/
+gen_r9/
+gen_r10/
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/

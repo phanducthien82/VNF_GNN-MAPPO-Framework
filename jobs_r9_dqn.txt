@@ -1,0 +1,3 @@
+T_dqn_fog_s7	runs_v3/fog/DQN_s7/last.pt	python3 scripts/run.py train --topo fog --topo-seed 1 --learner dqn --lagrangian 0.98 --beta 10 --eta 0 --lr 1e-4 --seed 7 --out runs_v3/fog/DQN_s7
+T_dqn_fog_s8	runs_v3/fog/DQN_s8/last.pt	python3 scripts/run.py train --topo fog --topo-seed 1 --learner dqn --lagrangian 0.98 --beta 10 --eta 0 --lr 1e-4 --seed 8 --out runs_v3/fog/DQN_s8
+T_dqn_fog_s9	runs_v3/fog/DQN_s9/last.pt	python3 scripts/run.py train --topo fog --topo-seed 1 --learner dqn --lagrangian 0.98 --beta 10 --eta 0 --lr 1e-4 --seed 9 --out runs_v3/fog/DQN_s9
